@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+font-family:'Poppins',sans-serif;
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+animation:fadeIn 0.6s ease;
+position:relative;
+max-width:400px;
+}
+
+.hidden{
+display:none;
+}
+
+img{
+max-width:320px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+cursor:pointer;
+}
+
+h1{
+color:white;
+margin-bottom:15px;
+}
+
+h2{
+color:white;
+font-weight:400;
+}
+
+button{
+padding:12px 28px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4d6d;
+cursor:pointer;
+font-weight:600;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.arrow{
+position:absolute;
+top:0;
+font-size:30px;
+cursor:pointer;
+color:white;
+}
+
+.back{
+left:-50px;
+}
+
+.forward{
+right:-50px;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(15px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+
+</head>
+<body>
+
+
+<!-- STEP 1 Curtain -->
+<div id="step1" class="container">
+
+<img onclick="showStep(2)"
+src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnpjYmlxc3I2dnU5YXozcGkzcGp0ZjE1aWFobWh4NGR0djJ2MnNhdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DL1WkiiVuwqnvprx0S/giphy.gif">
+
+<p style="color:white;">click me</p>
+
+</div>
+
+
+<!-- STEP 2 Hello handsome -->
+<div id="step2" class="container hidden">
+
+<h1>Hello handsome 😌</h1>
+
+<button onclick="showStep(3)">Hi</button>
+
+</div>
+
+
+<!-- STEP 3 Valentine Question -->
+<div id="step3" class="container hidden">
+
+<h1>Will you be my Valentine? ❤️</h1>
+
+<button onclick="showStep(4)">Yes 💕</button>
+
+<button onclick="showStep(5)">No 😤</button>
+
+<button onclick="showStep(6)">Obviously 😌</button>
+
+</div>
+
+
+<!-- STEP 4 YES -->
+<div id="step4" class="container hidden">
+
+<div class="arrow back" onclick="showStep(3)">←</div>
+
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm96NGtzNXlsMXRoNjliZWdlc3o5ZDFrZG9mZGpoeGNtZmhzbHg0cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NpL4D3Oc2bJUMAXF9P/giphy.gif">
+
+<h1>Try saying no 😌</h1>
+
+</div>
+
+
+<!-- STEP 5 NO -->
+<div id="step5" class="container hidden">
+
+<div class="arrow back" onclick="showStep(3)">←</div>
+
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3J2eTE4aHZwZzA0cW94ODc2YmJqeHY0dnkzanoxcTZ4M2p4YWd2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/XXqWrBh1sv1Q2W1F6u/giphy.gif">
+
+</div>
+
+
+<!-- STEP 6 OBVIOUSLY -->
+<div id="step6" class="container hidden">
+
+<div class="arrow back" onclick="showStep(3)">←</div>
+
+<div class="arrow forward" onclick="showStep(7)">→</div>
+
+<div class="tenor-gif-embed"
+data-postid="7549072801185261876"
+data-share-method="host"
+data-width="320px">
+</div>
+
+<h1>I knew it 😌❤️</h1>
+
+</div>
+
+
+<!-- STEP 7 FINAL LOVE -->
+<div id="step7" class="container hidden">
+
+<h1>I love you soulmate.</h1>
+
+<div class="tenor-gif-embed"
+data-postid="7893254"
+data-share-method="host"
+data-width="320px">
+</div>
+
+<h1>Bye 😉</h1>
+
+</div>
+
+
+<script>
+
+function showStep(step){
+
+for(let i=1;i<=7;i++){
+
+let el=document.getElementById("step"+i);
+
+if(el){
+el.classList.add("hidden");
+}
+
+}
+
+document.getElementById("step"+step).classList.remove("hidden");
+
+}
+
+</script>
+
+
+<script async src="https://tenor.com/embed.js"></script>
+
+
+</body>
+</html>
